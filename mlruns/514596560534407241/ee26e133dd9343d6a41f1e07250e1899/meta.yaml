@@ -1,0 +1,14 @@
+artifact_uri: file:c:/Users/RAJ PAL/Desktop/Projects/Churn-Prediction/mlruns/514596560534407241/ee26e133dd9343d6a41f1e07250e1899/artifacts
+end_time: 1776402724325
+entry_point_name: ''
+experiment_id: '514596560534407241'
+lifecycle_stage: active
+run_id: ee26e133dd9343d6a41f1e07250e1899
+run_name: LogisticRegression
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1776402701948
+status: 3
+tags: []
+user_id: RAJ PAL

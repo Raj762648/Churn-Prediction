@@ -1,0 +1,23 @@
+artifact_path: file:c:/Users/RAJ PAL/Desktop/Projects/Churn-Prediction/mlruns/514596560534407241/models/m-cf67449ce4654452816e0551e1788f23/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.13.0
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.8.0
+    skops_trusted_types: null
+mlflow_version: 3.10.1
+model_id: m-cf67449ce4654452816e0551e1788f23
+model_size_bytes: 801280
+model_uuid: m-cf67449ce4654452816e0551e1788f23
+prompts: null
+run_id: 86bce225f5cc4b51a4afb44c0a72d817
+utc_time_created: '2026-04-12 18:00:16.116714'

@@ -1,0 +1,6 @@
+destination_id: m-cf67449ce4654452816e0551e1788f23
+destination_type: MODEL_OUTPUT
+source_id: m-cf67449ce4654452816e0551e1788f23
+source_type: RUN_OUTPUT
+step: 0
+tags: {}

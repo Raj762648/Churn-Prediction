@@ -1,0 +1,14 @@
+artifact_uri: file:c:/Users/RAJ PAL/Desktop/Projects/Churn-Prediction/mlruns/514596560534407241/1bac6fafb389483ab9fc9b0abf823250/artifacts
+end_time: 1776016769184
+entry_point_name: ''
+experiment_id: '514596560534407241'
+lifecycle_stage: active
+run_id: 1bac6fafb389483ab9fc9b0abf823250
+run_name: RandomForest
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1776016757983
+status: 3
+tags: []
+user_id: RAJ PAL

@@ -1,0 +1,14 @@
+artifact_uri: file:c:/Users/RAJ PAL/Desktop/Projects/Churn-Prediction/mlruns/514596560534407241/df6c04d636654845adb43c3977565565/artifacts
+end_time: 1776086110204
+entry_point_name: ''
+experiment_id: '514596560534407241'
+lifecycle_stage: active
+run_id: df6c04d636654845adb43c3977565565
+run_name: XGBoost
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1776086102068
+status: 3
+tags: []
+user_id: RAJ PAL

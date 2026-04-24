@@ -1,0 +1,10 @@
+artifact_location: file:c:/Users/RAJ PAL/Desktop/Projects/Churn-Prediction/mlruns/514596560534407241/models/m-f0af21c2e56d4096b27b7ef3f556cf65/artifacts
+creation_timestamp: 1777037883095
+experiment_id: '514596560534407241'
+last_updated_timestamp: 1777037892168
+model_id: m-f0af21c2e56d4096b27b7ef3f556cf65
+model_type: null
+name: model
+source_run_id: de12958e0fa5484e9cfaa4164d824d07
+status: 2
+status_message: null
